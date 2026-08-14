@@ -1,0 +1,17 @@
+# Core ML — M4 Mac (MPS support built-in)
+torch>=2.13.0
+torchvision>=0.28.0
+
+# Face Detection
+insightface>=1.0.0
+onnxruntime>=1.27.0
+
+# Image Processing
+opencv-python>=5.0.0
+Pillow>=10.0.0
+numpy>=2.0.0
+
+# Utilities
+tqdm>=4.65.0
+scipy>=1.11.0
+scikit-image>=0.21.0

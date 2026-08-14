@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset (large)
+dataset/
+
+# Outputs
+outputs/
+
+# macOS
+.DS_Store
+
+# Model weights
+weights/
+new_weights/
+
+# All .pth files
+*.pth
